@@ -15,9 +15,9 @@
 + Logged in users can post their own recipes
 + Logged in users can edit their own recipes
 
-5. ### Tags
-+ Recipes can have tags to help them be filtered out better in search
-+ Tags can include dietary restrictions, types of food in it, etc.
+5. ### Comments and Ratings
++ Logged in Users can post comments on recipes
++ Logged in Users can rate recipes 
 
 6. ### Search
 + Users can search for recipes based on words input into a search bar
