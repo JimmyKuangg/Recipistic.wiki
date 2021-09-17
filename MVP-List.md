@@ -21,7 +21,6 @@
 
 6. ### Search
 + Users can search for recipes based on words input into a search bar
-+ Users have access to an advanced search, filtering things out by tags
 
 7. ### Production README
 
