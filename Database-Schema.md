@@ -19,9 +19,10 @@
 | `title`         | string        | not null              |
 | `body`          | string        | not null              |
 | `user_id`       | integer       | not null, foreign key |
-| 'created_at'    | datetime      | not null              |
-| 'updated_at'    | datetime      | not null              |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 + index on user_id
++ user_id references users
 
 ## `ratings`
 | **column name** | **data type** | **details**                    |
@@ -32,3 +33,22 @@
 | `recipe_id`     | integer       | not null, indexed, foreign_key |
 | `created_at`    | integer       | not null                       |
 | `updated_at`    | integer       | not null                       |
++ index on user_id
++ user_id references users
++ index on recipe_id
++ recipe_id references recipes
++ index on [chirp_id, user_id], unique: true
+
+## `comments`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `body`          | text          | not null              |
+| `user_id`       | integer       | not null, foreign_key |
+| `recipe_id`     | integer       | not null, foreign_key |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
++ index on user_id
++ user_id references users
++ index on recipe_id
++ recipe_id references recipes
