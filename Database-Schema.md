@@ -11,3 +11,24 @@
 + index on username, unique: true
 + index on email, unique: true
 + index on session_token, unique: true
+
+## `recipes`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `title`         | string        | not null              |
+| `body`          | string        | not null              |
+| `user_id`       | integer       | not null, foreign key |
+| 'created_at'    | datetime      | not null              |
+| 'updated_at'    | datetime      | not null              |
++ index on user_id
+
+## `ratings`
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `rating`        | integer       | not null, indexed              |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `recipe_id`     | integer       | not null, indexed, foreign_key |
+| `created_at`    | integer       | not null                       |
+| `updated_at`    | integer       | not null                       |
