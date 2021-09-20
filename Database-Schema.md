@@ -24,6 +24,29 @@
 + index on user_id
 + user_id references users
 
+## `ingredients`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `item`          | string        | not null              |
+| `description`   | string        | not null              |
+| `recipe_id`     | integer       | not null, foreign key |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
++ index on recipe_id
++ recipe_id references recipes
+
+## steps 
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `description`   | string        | not null              |
+| `recipe_id`     | integer       | not null, foreign key |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
++ index on recipe_id
++ recipe_id references recipes
+
 ## `ratings`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
