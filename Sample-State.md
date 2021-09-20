@@ -94,5 +94,5 @@
   recipes: ["Title can't be blank", "Body can't be blank"],
   ...
  }
-}```
+}
   
