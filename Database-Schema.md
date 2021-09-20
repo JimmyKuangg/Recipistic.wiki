@@ -36,7 +36,7 @@
 + index on recipe_id
 + recipe_id references recipes
 
-## steps 
+## `steps` 
 | **column name** | **data type** | **details**           |
 |-----------------|---------------|-----------------------|
 | `id`            | integer       | not null, primary key |
