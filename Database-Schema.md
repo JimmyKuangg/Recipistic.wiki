@@ -37,7 +37,7 @@
 + user_id references users
 + index on recipe_id
 + recipe_id references recipes
-+ index on [chirp_id, user_id], unique: true
++ index on [recipe_id, user_id], unique: true
 
 ## `comments`
 | **column name** | **data type** | **details**           |
