@@ -1,5 +1,5 @@
-`{
- entities: {
+> {
+>  entities: {
     users: {
       1: {
        id: 1,
@@ -94,5 +94,5 @@
   recipes: ["Title can't be blank", "Body can't be blank"],
   ...
  }
-}`
-   
+} 
+  
