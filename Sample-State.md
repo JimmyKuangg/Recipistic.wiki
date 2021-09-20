@@ -1,13 +1,13 @@
-{\
- entities: {\
-    users: {\
-      1: {\
-       id: 1,\
-       username: 'homechef123',\
-       email: 'homechef123@somewebsite.com'\
-      },\
-      2: {\
-       id: 2,\
+```{
+ entities: {
+    users: {
+      1: {
+       id: 1,
+       username: 'homechef123',
+       email: 'homechef123@somewebsite.com'
+      },
+      2: {
+       id: 2,
        username: 'breadmaker',
        email: 'sourdoughgod@gmule.com'
       },
@@ -94,5 +94,5 @@
   recipes: ["Title can't be blank", "Body can't be blank"],
   ...
  }
-} 
+}```
   
