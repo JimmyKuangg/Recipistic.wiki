@@ -1,4 +1,3 @@
 `Root`
-- Nav
-- App
-```
+- `Nav`
+- `App`
