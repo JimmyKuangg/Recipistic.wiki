@@ -3,3 +3,6 @@
 - `App`
 - `Main`
 - `Footer`
+
+`/`
+- `Splash`
