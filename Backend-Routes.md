@@ -1,1 +1,2 @@
-To be filled out
+### HTML
+- `GET /StaticPagesController#root`
