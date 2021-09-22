@@ -1,5 +1,4 @@
-```
-Root
+`Root`
 - Nav
 - App
 ```
