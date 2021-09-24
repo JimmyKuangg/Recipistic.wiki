@@ -13,37 +13,37 @@
 + index on session_token, unique: true
 
 ## `recipes`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `title`         | string        | not null              |
-| `body`          | string        | not null              |
-| `user_id`       | integer       | not null, foreign key |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `title`         | string        | not null                       |
+| `body`          | string        | not null                       |
+| `user_id`       | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 + index on user_id
 + user_id references users
 
 ## `ingredients`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `item`          | string        | not null              |
-| `description`   | string        | not null              |
-| `recipe_id`     | integer       | not null, foreign key |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                   |
+|-----------------|---------------|-------------------------------| 
+| `id`            | integer       | not null, primary key         |
+| `item`          | string        | not null                      |
+| `description`   | string        | not null                      |
+| `recipe_id`     | integer       | not null, indexed,foreign key |
+| `created_at`    | datetime      | not null                      |
+| `updated_at`    | datetime      | not null                      | 
 + index on recipe_id
 + recipe_id references recipes
 
 ## `steps` 
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `description`   | string        | not null              |
-| `recipe_id`     | integer       | not null, foreign key |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `description`   | string        | not null                       |
+| `recipe_id`     | integer       | not null, indexed, foreign key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |
 + index on recipe_id
 + recipe_id references recipes
 
@@ -63,14 +63,14 @@
 + index on [recipe_id, user_id], unique: true
 
 ## `comments`
-| **column name** | **data type** | **details**           |
-|-----------------|---------------|-----------------------|
-| `id`            | integer       | not null, primary key |
-| `body`          | text          | not null              |
-| `user_id`       | integer       | not null, foreign_key |
-| `recipe_id`     | integer       | not null, foreign_key |
-| `created_at`    | datetime      | not null              |
-| `updated_at`    | datetime      | not null              |
+| **column name** | **data type** | **details**                    |
+|-----------------|---------------|--------------------------------|
+| `id`            | integer       | not null, primary key          |
+| `body`          | text          | not null                       |
+| `user_id`       | integer       | not null, indexed, foreign_key |
+| `recipe_id`     | integer       | not null, indexed, foreign_key |
+| `created_at`    | datetime      | not null                       |
+| `updated_at`    | datetime      | not null                       |   
 + index on user_id
 + user_id references users
 + index on recipe_id
