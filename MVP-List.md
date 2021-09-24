@@ -13,7 +13,7 @@
 4. ### Recipes
 + Users can see recipes
 + Logged in users can post their own recipes
-+ Logged in users can edit their own recipes
++ Logged in users can edit or delete their own recipes
 
 5. ### Comments and Ratings
 + Logged in Users can post comments on recipes
