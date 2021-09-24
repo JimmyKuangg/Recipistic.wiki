@@ -1,29 +1,29 @@
 `Root`
-- `Nav`
-- `App`
-- `Main`
-- `Footer`
+- `nav`
+- `app`
+- `main`
+- `footer`
 
 `/`
-- `Splash`
+- `splash`
 
 `/signup`
-- `Userform`
+- `userForm`
 
 `/login`
-- `Userform`
+- `userForm`
 
 `/recipes`
-- `Recipeindex`
+- `recipeIndex`
 
 `/recipes/new`
-- `Recipeform`
+- `recipeForm`
 
 `/recipes/:recipe_id`
-- `Recipeshow`
-- `Commentshow`
-- `Ratingshow`
+- `recipeShow`
+- `commentShow`
+- `ratingShow`
 
 `/search`
-- `Recipeindex`
+- `recipeIndex`
 
