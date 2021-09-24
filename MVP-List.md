@@ -1,6 +1,6 @@
 App that houses recipes, allows users to login, signup, create their own recipes, and share them amongst other users of the site.
 
-1. ### Hosting on Heroku (09/27/2021)
+1. ### Hosting on Heroku (09/27/2021, 1 day)
 
 2. ### Register for a new account, login, and demo login (09/27/2021, 3 days)
 + Users can register a new account
@@ -24,5 +24,5 @@ App that houses recipes, allows users to login, signup, create their own recipes
 6. ### Search (10/07/2021, 1 day)
 + Users can search for recipes based on words input into a search bar
 
-7. ### Production README (10/08/2021)
+7. ### Production README (10/08/2021, 1 day)
 
