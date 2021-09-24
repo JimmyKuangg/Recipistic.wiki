@@ -1,4 +1,4 @@
-++ Welcome to the Recipistic wiki!
+## Welcome to the Recipistic wiki!
 
 + [MVP List](https://github.com/JimmyKuangg/Recipistic/wiki/MVP-List)
 + [Sample State](https://github.com/JimmyKuangg/Recipistic/wiki/Sample-State)
