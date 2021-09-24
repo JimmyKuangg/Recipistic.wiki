@@ -1,3 +1,5 @@
+App that houses recipes, allows users to login, signup, create their own recipes, and share them amongst other users of the site.
+
 1. ### Hosting on Heroku (09/19/2021)
 
 2. ### Register for a new account, login, and demo login 
