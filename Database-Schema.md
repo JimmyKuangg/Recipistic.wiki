@@ -8,9 +8,9 @@
 | `session_token`   | string        | not null, indexed, unique |
 | `created_at`      | datetime      | not null                  |
 | `updated_at`      | datetime      | not null                  |
-+ index on `username`, `unique: true`
-+ index on `email`, `unique: true`
-+ index on `session_token`, `unique: true`
++ index on `username`
++ index on `email`
++ index on `session_token`
 
 ## `recipes`
 | **column name** | **data type** | **details**                    |
@@ -60,8 +60,8 @@
 + `user_id` references `users`
 + index on `recipe_id`
 + `recipe_id` references `recipes`
-+ index on [`id`, `user_id`], `unique: true`
-+ index on [`id`, `recipe_id`], `unique: true`
++ index on [`id`, `user_id`]
++ index on [`id`, `recipe_id`]
 
 ## `comments`
 | **column name** | **data type** | **details**                    |
