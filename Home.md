@@ -6,4 +6,4 @@
 + [Frontend Routes and Components](https://github.com/JimmyKuangg/Recipistic/wiki/Frontend-Routes-and-Components)
 + [Backend Routes](https://github.com/JimmyKuangg/Recipistic/wiki/Backend-Routes)
 
-### [Live Site!]()
+### [Live Site!](https://recipistic.herokuapp.com/)
