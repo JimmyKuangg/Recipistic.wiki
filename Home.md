@@ -1,7 +1,6 @@
 Welcome to the Recipistic wiki!
 <br/>
-+ <a href="https://github.com/JimmyKuangg/Recipistic/wiki/MVP-List">MVP List</a>
-<br/>
++ [MVP List](https://github.com/JimmyKuangg/Recipistic/wiki/MVP-List)
 + <a href="https://github.com/JimmyKuangg/Recipistic/wiki/Sample-State">Sample State</a>
 <br/>
 + <a href="https://github.com/JimmyKuangg/Recipistic/wiki/Database-Schema">Database Schema</a>
