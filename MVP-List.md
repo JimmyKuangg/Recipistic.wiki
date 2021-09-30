@@ -9,7 +9,6 @@ App that houses recipes, allows users to login, signup, create their own recipes
 
 3. ### Profiles (09/30/2021, 2 days) 
 + Profiles can display a bio of the user
-+ Profiles can have external links for the user's social media
 + Users can see another users posted recipes if they are made public
 
 4. ### Recipes (10/02/2021, 3 days)
