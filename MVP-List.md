@@ -13,8 +13,6 @@ App that houses recipes, allows users to login, signup, create their own recipes
 
 4. ### Recipes (10/02/2021, 3 days)
 + Users can see recipes
-+ Logged in users can post their own recipes
-+ Logged in users can edit or delete their own recipes
 
 5. ### Comments and Ratings (10/05/2021, 2 days)
 + Logged in Users can post comments on recipes
