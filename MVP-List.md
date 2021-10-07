@@ -5,11 +5,10 @@ App that houses recipes, allows users to login, signup, create their own recipes
 2. ### Register for a new account, login, and demo login (09/27/2021, 3 days)
 + Users can register a new account
 + Users who are logged in can save recipes to their favorites
-+ Users can post their own recipes 
 
 3. ### Profiles (09/30/2021, 2 days) 
 + Profiles can display a bio of the user
-+ Users can see another users posted recipes if they are made public
++ Users can see another users posted recipes
 
 4. ### Favorites (10/02/2021, 3 days)
 + Users can favorite recipes
