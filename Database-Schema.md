@@ -47,11 +47,12 @@
 + index on `recipe_id`
 + `recipe_id` references `recipes`
 
-## `ratings`
+## `reviews`
 | **column name** | **data type** | **details**                    |
 |-----------------|---------------|--------------------------------|
 | `id`            | integer       | not null, primary key          |
-| `rating`        | integer       | not null, indexed              |
+| `body`          | text          | not null                       |
+| `rating`        | integer       | not null                       |
 | `user_id`       | integer       | not null, indexed, foreign key |
 | `recipe_id`     | integer       | not null, indexed, foreign_key |
 | `created_at`    | integer       | not null                       |
@@ -62,16 +63,16 @@
 + `recipe_id` references `recipes`
 + index on [`id`, `user_id`]
 + index on [`id`, `recipe_id`]
++ unique on [`recipe_id`, `user_id`]
 
-## `comments`
-| **column name** | **data type** | **details**                    |
-|-----------------|---------------|--------------------------------|
-| `id`            | integer       | not null, primary key          |
-| `body`          | text          | not null                       |
-| `user_id`       | integer       | not null, indexed, foreign_key |
-| `recipe_id`     | integer       | not null, indexed, foreign_key |
-| `created_at`    | datetime      | not null                       |
-| `updated_at`    | datetime      | not null                       |   
+## `favorites`
+| **column name** | **data type** | **details**           |
+|-----------------|---------------|-----------------------|
+| `id`            | integer       | not null, primary key |
+| `user_id`       | integer       | not null, foreign_key |
+| `recipe_id`     | integer       | not null, foreign_key |
+| `created_at`    | datetime      | not null              |
+| `updated_at`    | datetime      | not null              |
 + index on `user_id`
 + `user_id` references `users`
 + index on `recipe_id`
