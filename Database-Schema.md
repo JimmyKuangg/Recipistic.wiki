@@ -77,3 +77,4 @@
 + `user_id` references `users`
 + index on `recipe_id`
 + `recipe_id` references `recipes`
++ uniqueness on [`user_id`, `recipe_id`]
